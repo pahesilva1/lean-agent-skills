@@ -1,0 +1,11 @@
+{
+  "name": "lean-agent-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Two agent skills: a shared render queue with cloud overflow, and cheap restarts for long agent sessions.",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test fast-ai-video-render-queue/scripts/lib.test.mjs fast-ai-video-render-queue/scripts/cli.test.mjs fast-ai-video-render-queue/scripts/safety.test.mjs cut-agent-context-cost/scripts/context.test.mjs"
+  }
+}
